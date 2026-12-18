@@ -1,4 +1,7 @@
 # Future Media (V20)
+<p align="center">
+  <img src="ic_launcher.png" width="200" alt="Future Media Logo">
+</p>
 
 ![Version](https://img.shields.io/badge/Version-V20-blue?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/Platform-Android-green?style=for-the-badge)
